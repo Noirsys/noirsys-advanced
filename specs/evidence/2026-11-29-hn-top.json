@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-11-29T18:38:55+00:00",
+  "stories": [
+    {
+      "id": "50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "points": 976,
+      "comments": 390,
+      "created_at": "2026-11-28T10:37:40Z",
+      "pph": 30.48,
+      "query": "claude code"
+    },
+    {
+      "id": "50686688",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "points": 488,
+      "comments": 240,
+      "created_at": "2026-11-29T10:46:31Z",
+      "pph": 61.98,
+      "query": "mcp"
+    },
+    {
+      "id": "50687817",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "points": 87,
+      "comments": 81,
+      "created_at": "2026-11-29T13:43:04Z",
+      "pph": 17.644,
+      "query": "ai agents"
+    },
+    {
+      "id": "50687017",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "points": 64,
+      "comments": 35,
+      "created_at": "2026-11-29T11:37:24Z",
+      "pph": 9.11,
+      "query": "mcp"
+    },
+    {
+      "id": "50682432",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "points": 58,
+      "comments": 23,
+      "created_at": "2026-11-28T21:47:13Z",
+      "pph": 2.78,
+      "query": "claude code"
+    },
+    {
+      "id": "50675831",
+      "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "points": 34,
+      "comments": 21,
+      "created_at": "2026-11-28T08:37:09Z",
+      "pph": 0.999,
+      "query": "claude code"
+    },
+    {
+      "id": "50684551",
+      "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "points": 28,
+      "comments": 13,
+      "created_at": "2026-11-29T02:52:45Z",
+      "pph": 1.776,
+      "query": "mcp"
+    },
+    {
+      "id": "50668976",
+      "title": "Claude allegedly silently altering code outputs instead of doing refusals",
+      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+      "points": 19,
+      "comments": 6,
+      "created_at": "2026-11-27T16:57:34Z",
+      "pph": 0.382,
+      "query": "claude code"
+    },
+    {
+      "id": "50681400",
+      "title": "Canada as a strategy-game hex map",
+      "url": "https://canadahex.ca/",
+      "points": 16,
+      "comments": 5,
+      "created_at": "2026-11-28T19:54:21Z",
+      "pph": 0.704,
+      "query": "mcp"
+    },
+    {
+      "id": "50670940",
+      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "url": "https://www.clawdtime.com/",
+      "points": 13,
+      "comments": 9,
+      "created_at": "2026-11-27T19:52:07Z",
+      "pph": 0.278,
+      "query": "claude code"
+    }
+  ]
+}
