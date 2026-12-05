@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-05T18:44:11+00:00",
+  "stories": [
+    {
+      "id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "points": 782,
+      "comments": 396,
+      "created_at": "2026-12-05T00:32:42Z",
+      "pph": 42.987,
+      "query": "mcp"
+    },
+    {
+      "id": "50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "points": 120,
+      "comments": 44,
+      "created_at": "2026-12-05T15:38:36Z",
+      "pph": 38.796,
+      "query": "ai agents"
+    },
+    {
+      "id": "50773105",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "points": 75,
+      "comments": 40,
+      "created_at": "2026-12-05T13:06:08Z",
+      "pph": 13.311,
+      "query": "mcp"
+    },
+    {
+      "id": "50766754",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "points": 34,
+      "comments": 18,
+      "created_at": "2026-12-04T20:58:12Z",
+      "pph": 1.562,
+      "query": "mcp"
+    },
+    {
+      "id": "50767806",
+      "title": "Port your codebase to Rust with AI coding agents",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "points": 12,
+      "comments": 2,
+      "created_at": "2026-12-04T22:30:07Z",
+      "pph": 0.593,
+      "query": "ai agents"
+    },
+    {
+      "id": "50764740",
+      "title": "Show HN: Pushq \u2013 MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+      "url": "https://pushqueue.dev/",
+      "points": 12,
+      "comments": 0,
+      "created_at": "2026-12-04T18:22:29Z",
+      "pph": 0.493,
+      "query": "mcp"
+    },
+    {
+      "id": "50771404",
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com/",
+      "points": 11,
+      "comments": 0,
+      "created_at": "2026-12-05T08:17:20Z",
+      "pph": 1.053,
+      "query": "claude code"
+    },
+    {
+      "id": "50764484",
+      "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "points": 7,
+      "comments": 0,
+      "created_at": "2026-12-04T18:04:14Z",
+      "pph": 0.284,
+      "query": "ai agents"
+    },
+    {
+      "id": "50774037",
+      "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "points": 7,
+      "comments": 0,
+      "created_at": "2026-12-05T14:41:55Z",
+      "pph": 1.734,
+      "query": "mcp"
+    },
+    {
+      "id": "50771276",
+      "title": "Show HN: ChainYourMac \u2013 a scrolling window manager for macOS",
+      "url": "https://chainyourmac.com/",
+      "points": 7,
+      "comments": 4,
+      "created_at": "2026-12-05T07:53:41Z",
+      "pph": 0.646,
+      "query": "mcp"
+    }
+  ]
+}
