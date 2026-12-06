@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-06T18:40:37+00:00",
+  "stories": [
+    {
+      "id": "50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "points": 809,
+      "comments": 426,
+      "created_at": "2026-12-05T00:32:42Z",
+      "pph": 19.201,
+      "query": "mcp"
+    },
+    {
+      "id": "50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "points": 474,
+      "comments": 161,
+      "created_at": "2026-12-05T15:38:36Z",
+      "pph": 17.534,
+      "query": "ai agents"
+    },
+    {
+      "id": "50780204",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "points": 291,
+      "comments": 107,
+      "created_at": "2026-12-06T02:14:12Z",
+      "pph": 17.7,
+      "query": "mcp"
+    },
+    {
+      "id": "50781892",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "points": 247,
+      "comments": 122,
+      "created_at": "2026-12-06T07:53:47Z",
+      "pph": 22.911,
+      "query": "mcp"
+    },
+    {
+      "id": "50773105",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "points": 133,
+      "comments": 59,
+      "created_at": "2026-12-05T13:06:08Z",
+      "pph": 4.497,
+      "query": "mcp"
+    },
+    {
+      "id": "50779417",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "points": 122,
+      "comments": 79,
+      "created_at": "2026-12-06T00:06:27Z",
+      "pph": 6.57,
+      "query": "claude code"
+    },
+    {
+      "id": "50774037",
+      "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "points": 36,
+      "comments": 11,
+      "created_at": "2026-12-05T14:41:55Z",
+      "pph": 1.287,
+      "query": "mcp"
+    },
+    {
+      "id": "50771404",
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com/",
+      "points": 19,
+      "comments": 0,
+      "created_at": "2026-12-05T08:17:20Z",
+      "pph": 0.553,
+      "query": "claude code"
+    },
+    {
+      "id": "50775764",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://arxiv.org/abs/2612.02638",
+      "points": 13,
+      "comments": 0,
+      "created_at": "2026-12-05T17:34:14Z",
+      "pph": 0.518,
+      "query": "ai agents"
+    },
+    {
+      "id": "50781207",
+      "title": "Show HN: A2a-gateway \u2013 Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "points": 13,
+      "comments": 1,
+      "created_at": "2026-12-06T05:17:00Z",
+      "pph": 0.971,
+      "query": "mcp"
+    }
+  ]
+}
