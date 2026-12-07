@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-07T23:45:20+00:00",
+  "stories": [
+    {
+      "id": "50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "points": 303,
+      "comments": 55,
+      "created_at": "2026-12-07T21:06:26Z",
+      "pph": 114.408,
+      "query": "mcp"
+    },
+    {
+      "id": "50798894",
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "url": "https://wheretoretire.app",
+      "points": 58,
+      "comments": 41,
+      "created_at": "2026-12-07T18:50:29Z",
+      "pph": 11.802,
+      "query": "mcp"
+    },
+    {
+      "id": "50795511",
+      "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+      "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+      "points": 27,
+      "comments": 5,
+      "created_at": "2026-12-07T14:17:32Z",
+      "pph": 2.853,
+      "query": "claude code"
+    },
+    {
+      "id": "50796130",
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "points": 15,
+      "comments": 14,
+      "created_at": "2026-12-07T15:10:53Z",
+      "pph": 1.749,
+      "query": "ai agents"
+    },
+    {
+      "id": "50797795",
+      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "points": 6,
+      "comments": 1,
+      "created_at": "2026-12-07T17:21:52Z",
+      "pph": 0.939,
+      "query": "ai agents"
+    },
+    {
+      "id": "50798431",
+      "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+      "url": "https://theoma.ai",
+      "points": 5,
+      "comments": 2,
+      "created_at": "2026-12-07T18:15:39Z",
+      "pph": 0.91,
+      "query": "ai agents"
+    },
+    {
+      "id": "50796763",
+      "title": "Show HN: Photon \u2013 a tiny open-weights model that flags log anomalies on a CPU",
+      "url": "https://superlog.sh/blog/introducing-photon",
+      "points": 5,
+      "comments": 3,
+      "created_at": "2026-12-07T15:58:09Z",
+      "pph": 0.642,
+      "query": "mcp"
+    },
+    {
+      "id": "50786319",
+      "title": "Add a stylish and info-dense status line to Claude Code",
+      "url": "https://www.visualmode.dev/add-stylish-and-info-dense-status-line-to-claude-code",
+      "points": 5,
+      "comments": 0,
+      "created_at": "2026-12-06T18:39:26Z",
+      "pph": 0.172,
+      "query": "claude code"
+    },
+    {
+      "id": "50801595",
+      "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+      "url": "https://github.com/EveningStudy/verre",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-07T22:29:54Z",
+      "pph": 3.181,
+      "query": "mcp"
+    },
+    {
+      "id": "50787423",
+      "title": "Show HN: A dedicated inbox for code review",
+      "url": "https://plannotator.ai/inbox/review/",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-06T20:31:28Z",
+      "pph": 0.147,
+      "query": "claude code"
+    }
+  ]
+}
