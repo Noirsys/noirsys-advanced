@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-08T21:53:36+00:00",
+  "stories": [
+    {
+      "id": "50808749",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "points": 465,
+      "comments": 262,
+      "created_at": "2026-12-08T14:25:02Z",
+      "pph": 62.196,
+      "query": "ai agents"
+    },
+    {
+      "id": "50811663",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "points": 116,
+      "comments": 75,
+      "created_at": "2026-12-08T17:50:55Z",
+      "pph": 28.678,
+      "query": "ai agents"
+    },
+    {
+      "id": "50802246",
+      "title": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "points": 53,
+      "comments": 35,
+      "created_at": "2026-12-07T23:38:36Z",
+      "pph": 2.382,
+      "query": "claude code"
+    },
+    {
+      "id": "50807502",
+      "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "points": 27,
+      "comments": 3,
+      "created_at": "2026-12-08T12:47:36Z",
+      "pph": 2.967,
+      "query": "claude code"
+    },
+    {
+      "id": "50812926",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "points": 19,
+      "comments": 6,
+      "created_at": "2026-12-08T19:08:47Z",
+      "pph": 6.916,
+      "query": "claude code"
+    },
+    {
+      "id": "50801595",
+      "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+      "url": "https://github.com/EveningStudy/verre",
+      "points": 7,
+      "comments": 2,
+      "created_at": "2026-12-07T22:29:54Z",
+      "pph": 0.299,
+      "query": "claude code"
+    },
+    {
+      "id": "50809804",
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-08T15:43:27Z",
+      "pph": 0.973,
+      "query": "ai agents"
+    },
+    {
+      "id": "50809643",
+      "title": "Show HN: Let Codex or Claude Code help protect your Mac",
+      "url": "https://github.com/jin-su-choi/activity-observer",
+      "points": 6,
+      "comments": 4,
+      "created_at": "2026-12-08T15:30:45Z",
+      "pph": 0.94,
+      "query": "claude code"
+    },
+    {
+      "id": "50813120",
+      "title": "Ask HN: I'm concerned about the asymmetry",
+      "url": "https://news.ycombinator.com/item?id=50813120",
+      "points": 5,
+      "comments": 2,
+      "created_at": "2026-12-08T19:20:36Z",
+      "pph": 1.961,
+      "query": "ai agents"
+    },
+    {
+      "id": "50813415",
+      "title": "Show HN: Hotline \u2013 Text or call local Claude Code and Codex from your phone",
+      "url": "https://github.com/1broseidon/hotline",
+      "points": 5,
+      "comments": 3,
+      "created_at": "2026-12-08T19:39:22Z",
+      "pph": 2.235,
+      "query": "mcp"
+    }
+  ]
+}
