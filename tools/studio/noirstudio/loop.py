@@ -59,6 +59,13 @@ def next_entry(specs_dir: Path) -> str:
     return f"{(max(nums) + 1) if nums else 1:03d}"
 
 
+def _has_new_work(activity: Dict) -> bool:
+    """True when the activity record holds any commit or render."""
+    if activity.get("renders"):
+        return True
+    return any(r.get("commits") or (r.get("totals") or {}).get("commits") for r in activity.get("repos", []))
+
+
 def default_branch(repo: Path) -> str:
     proc = _run(["git", "symbolic-ref", "refs/remotes/origin/HEAD"], repo, check=False)
     if proc.returncode == 0 and proc.stdout.strip():
@@ -217,10 +224,16 @@ def run_agent_log(repo: Path, *, draft: str = "auto", push: bool = False, pr: bo
     activity_path = repo / "specs" / "evidence" / f"{date}-activity.json"
     activity_path.parent.mkdir(parents=True, exist_ok=True)
     # the loop's own commits (materials, merges) are bookkeeping, not work she did for him
-    activity_path.write_text(json.dumps(collect([repo], since="1.day", render_roots=[repo / "renders"],
-                                                exclude_authors=[git_user]), indent=2), encoding="utf-8")
+    activity = collect([repo], since="1.day", render_roots=[repo / "renders"], exclude_authors=[git_user])
+    activity_path.write_text(json.dumps(activity, indent=2), encoding="utf-8")
     res.files.append(str(activity_path.relative_to(repo)))
     res.steps["activity"] = "ok"
+
+    # An entry whose draft already waits in a pull request is not drafted again on a day with nothing new:
+    # the number only moves when a person merges, so redrafting it daily just stacks commits on one PR.
+    if remote_exists and not _has_new_work(activity):
+        res.steps["commit"] = "skipped (entry already drafted and waiting for review; nothing new today)"
+        return res
 
     # headlines (verbatim)
     headlines_path = None
