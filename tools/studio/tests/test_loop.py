@@ -168,6 +168,45 @@ def test_rerun_reuses_remote_branch(tmp_path, monkeypatch):
     assert ("t", "later on main") in authored and not any(a == "noirstudio" for a, _ in authored)
 
 
+def test_rerun_with_nothing_new_leaves_the_open_draft_alone(tmp_path, monkeypatch):
+    """An entry already waiting in a PR is not redrafted on a day with no new work."""
+    origin = tmp_path / "origin.git"
+    subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(origin)], check=True)
+    repo = _make_repo(tmp_path)
+    _git(repo, "remote", "add", "origin", str(origin))
+    _git(repo, "push", "-q", "-u", "origin", "main")
+    _git(repo, "remote", "set-head", "origin", "main")
+
+    def fake_radar_run(config_path, out_dir, **kw):
+        (out_dir / "briefs").mkdir(parents=True, exist_ok=True)
+        (out_dir / "snapshots").mkdir(parents=True, exist_ok=True)
+        date = loop.datetime.now(loop.timezone.utc).strftime("%Y-%m-%d")
+        (out_dir / "snapshots" / f"{date}.json").write_text(json.dumps({"generated_at": "x", "stories": []}))
+        brief = out_dir / "briefs" / f"{date}.md"
+        brief.write_text(f"# Radar brief {loop.datetime.now(loop.timezone.utc).isoformat()}\n")
+        return brief
+
+    monkeypatch.setattr(radar_mod, "run", fake_radar_run)
+    for k in ("OPENROUTER_API_KEY", "DEEPSEEK_API_KEY", "YOUTUBE_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+
+    first = loop.run_agent_log(repo, draft="skip", push=True, pr=False, log=lambda _m: None)
+    assert first.steps["push"] == "ok"
+    before = _git(repo, "rev-parse", f"origin/{first.branch}")
+    monkeypatch.setattr(loop, "collect", lambda *a, **kw: {"repos": [{"commits": [], "totals": {"commits": 0}}],
+                                                           "renders": []})
+    second = loop.run_agent_log(repo, draft="skip", push=True, pr=False, log=lambda _m: None)
+    assert second.entry == first.entry
+    assert second.steps["commit"].startswith("skipped") and "push" not in second.steps
+    assert _git(repo, "rev-parse", f"origin/{first.branch}") == before
+
+
+def test_has_new_work():
+    assert not loop._has_new_work({"repos": [{"commits": [], "totals": {"commits": 0}}], "renders": []})
+    assert loop._has_new_work({"repos": [{"commits": [{"sha": "a"}], "totals": {"commits": 1}}], "renders": []})
+    assert loop._has_new_work({"repos": [], "renders": [{"path": "x.mp4"}]})
+
+
 def test_default_branch_keeps_slashes(tmp_path):
     repo = _make_repo(tmp_path)
     _git(repo, "update-ref", "refs/remotes/origin/claude/x", "HEAD")
