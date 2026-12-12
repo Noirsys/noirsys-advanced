@@ -1,0 +1,37 @@
+{
+  "collected_at": "2026-12-12T03:13:07+00:00",
+  "since": "1.day",
+  "repos": [
+    {
+      "path": "/home/runner/work/noirsys-advanced/noirsys-advanced",
+      "commits": [
+        {
+          "sha": "9f30b90032",
+          "date": "2026-12-11T16:04:23-05:00",
+          "author": "Noirsys",
+          "subject": "Merge pull request #7 from Noirsys/claude/agent-log-skip-empty-redraft",
+          "files": 0,
+          "insertions": 0,
+          "deletions": 0
+        },
+        {
+          "sha": "f35d95845d",
+          "date": "2026-12-11T16:36:57Z",
+          "author": "Claude",
+          "subject": "loop: don't redraft an entry already waiting in a PR on a day with nothing new",
+          "files": 2,
+          "insertions": 54,
+          "deletions": 2
+        }
+      ],
+      "totals": {
+        "commits": 2,
+        "files": 2,
+        "insertions": 54,
+        "deletions": 2,
+        "truncated": false
+      }
+    }
+  ],
+  "renders": []
+}

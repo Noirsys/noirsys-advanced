@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-12T03:13:06+00:00",
+  "stories": [
+    {
+      "id": "50847550",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "points": 518,
+      "comments": 280,
+      "created_at": "2026-12-11T01:58:35Z",
+      "pph": 20.521,
+      "query": "claude code"
+    },
+    {
+      "id": "50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "points": 18,
+      "comments": 16,
+      "created_at": "2026-12-11T22:04:24Z",
+      "pph": 3.498,
+      "query": "claude code"
+    },
+    {
+      "id": "50857901",
+      "title": "Discord rebuilt using Rust to reduce impact on PC resources",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
+      "points": 15,
+      "comments": 9,
+      "created_at": "2026-12-11T19:26:40Z",
+      "pph": 1.93,
+      "query": "mcp"
+    },
+    {
+      "id": "50852850",
+      "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
+      "url": "https://harakamail.com",
+      "points": 12,
+      "comments": 1,
+      "created_at": "2026-12-11T13:41:53Z",
+      "pph": 0.888,
+      "query": "mcp"
+    },
+    {
+      "id": "50856791",
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "points": 11,
+      "comments": 4,
+      "created_at": "2026-12-11T18:12:12Z",
+      "pph": 1.22,
+      "query": "ai agents"
+    },
+    {
+      "id": "50861626",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "points": 8,
+      "comments": 0,
+      "created_at": "2026-12-12T01:27:55Z",
+      "pph": 4.563,
+      "query": "ai agents"
+    },
+    {
+      "id": "50850654",
+      "title": "Instinct and Twin banned from WhatsApp",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "points": 8,
+      "comments": 0,
+      "created_at": "2026-12-11T09:28:30Z",
+      "pph": 0.451,
+      "query": "ai agents"
+    },
+    {
+      "id": "50859513",
+      "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+      "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+      "points": 7,
+      "comments": 3,
+      "created_at": "2026-12-11T21:27:53Z",
+      "pph": 1.217,
+      "query": "claude code"
+    },
+    {
+      "id": "50852137",
+      "title": "Show HN: Fardesk \u2013 WhatsApp Style Chat for Local Claude Code Sessions",
+      "url": "https://fardesk.franzai.com/",
+      "points": 6,
+      "comments": 3,
+      "created_at": "2026-12-11T12:43:29Z",
+      "pph": 0.414,
+      "query": "claude code"
+    },
+    {
+      "id": "50848166",
+      "title": "Elevated errors for Claude Fable 5.2, Mythos 5.2 and Opus 5.5 fast mode",
+      "url": "https://status.claude.com/incidents/ny2cxjf1b0hr",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-11T03:25:12Z",
+      "pph": 0.252,
+      "query": "claude code"
+    }
+  ]
+}
