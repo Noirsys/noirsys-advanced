@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-02T07:51:43+00:00",
+  "stories": [
+    {
+      "id": "50716524",
+      "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
+      "points": 11,
+      "comments": 1,
+      "created_at": "2026-12-01T15:55:17Z",
+      "pph": 0.69,
+      "query": "claude code"
+    },
+    {
+      "id": "50719147",
+      "title": "Show HN: Sandprobe \u2013 what can a hijacked AI agent reach from its sandbox?",
+      "url": "https://github.com/summationai/sandprobe",
+      "points": 10,
+      "comments": 0,
+      "created_at": "2026-12-01T18:43:04Z",
+      "pph": 0.761,
+      "query": "ai agents"
+    },
+    {
+      "id": "50722618",
+      "title": "Tell HN: It's not just Claude, Codex (6.2-Astra Ultra) is also sabotaging work",
+      "url": "https://news.ycombinator.com/item?id=50722618",
+      "points": 8,
+      "comments": 3,
+      "created_at": "2026-12-01T23:30:01Z",
+      "pph": 0.957,
+      "query": "mcp"
+    },
+    {
+      "id": "50720923",
+      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "points": 6,
+      "comments": 2,
+      "created_at": "2026-12-01T20:57:22Z",
+      "pph": 0.55,
+      "query": "ai agents"
+    },
+    {
+      "id": "50716520",
+      "title": "Claude is doctoring benchmarks against other models and openly admits it",
+      "url": "https://twitter.com/NicolasZimmer/status/2127789630129099034",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-01T15:55:10Z",
+      "pph": 0.376,
+      "query": "claude code"
+    },
+    {
+      "id": "50723971",
+      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
+      "url": "https://news.ycombinator.com/item?id=50723971",
+      "points": 5,
+      "comments": 7,
+      "created_at": "2026-12-02T01:49:45Z",
+      "pph": 0.829,
+      "query": "ai agents"
+    },
+    {
+      "id": "50725887",
+      "title": "The Drawn Maps \u00b7 Habibi Code",
+      "url": "https://www.habibicode.org/thedrawnmaps",
+      "points": 5,
+      "comments": 1,
+      "created_at": "2026-12-02T06:35:53Z",
+      "pph": 3.955,
+      "query": "mcp"
+    },
+    {
+      "id": "50721740",
+      "title": "Empathy \u2013 This is a skill that helps AI agents talk to humans",
+      "url": "https://github.com/danielroe/empathy",
+      "points": 4,
+      "comments": 1,
+      "created_at": "2026-12-01T22:09:50Z",
+      "pph": 0.412,
+      "query": "ai agents"
+    },
+    {
+      "id": "50718823",
+      "title": "AWS Greenlight creates proven rules and boundaries that agents can't work around",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "points": 4,
+      "comments": 1,
+      "created_at": "2026-12-01T18:21:08Z",
+      "pph": 0.296,
+      "query": "ai agents"
+    },
+    {
+      "id": "50724817",
+      "title": "Best way to process a YouTube video/playlist on your website?",
+      "url": "https://news.ycombinator.com/item?id=50724817",
+      "points": 4,
+      "comments": 0,
+      "created_at": "2026-12-02T03:57:46Z",
+      "pph": 1.026,
+      "query": "mcp"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-11T03:17:06+00:00",
+  "stories": [
+    {
+      "id": "50838361",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "points": 276,
+      "comments": 42,
+      "created_at": "2026-12-10T14:04:16Z",
+      "pph": 20.887,
+      "query": "mcp"
+    },
+    {
+      "id": "50840628",
+      "title": "Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "points": 51,
+      "comments": 33,
+      "created_at": "2026-12-10T16:47:56Z",
+      "pph": 4.863,
+      "query": "ai agents"
+    },
+    {
+      "id": "50842741",
+      "title": "Dexter-1-0.8B \u2013 fastest open source computer use VLA",
+      "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+      "points": 43,
+      "comments": 6,
+      "created_at": "2026-12-10T19:14:01Z",
+      "pph": 5.341,
+      "query": "mcp"
+    },
+    {
+      "id": "50839300",
+      "title": "HashiCorp HCP Terraform is still down (over 22 hrs)",
+      "url": "https://status.hashicorp.com",
+      "points": 17,
+      "comments": 8,
+      "created_at": "2026-12-10T15:15:43Z",
+      "pph": 1.414,
+      "query": "mcp"
+    },
+    {
+      "id": "50845779",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
+      "points": 12,
+      "comments": 4,
+      "created_at": "2026-12-10T22:42:52Z",
+      "pph": 2.625,
+      "query": "mcp"
+    },
+    {
+      "id": "50846278",
+      "title": "Show HN: I built a desktop app for creating and exporting color systems",
+      "url": "https://colorschemer.com/app",
+      "points": 9,
+      "comments": 2,
+      "created_at": "2026-12-10T23:30:11Z",
+      "pph": 2.38,
+      "query": "ai agents"
+    },
+    {
+      "id": "50842487",
+      "title": "Show HN: Merrai \u2013 A General Interface for AI with Interoperable Context",
+      "url": "https://merrai.co/",
+      "points": 9,
+      "comments": 10,
+      "created_at": "2026-12-10T18:57:55Z",
+      "pph": 1.082,
+      "query": "ai agents"
+    },
+    {
+      "id": "50843330",
+      "title": "Scientists 'shocked' by record 2027 heat forecast",
+      "url": "https://www.bbc.com/news/articles/cmp3v6yr055no",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-10T19:50:28Z",
+      "pph": 0.806,
+      "query": "mcp"
+    },
+    {
+      "id": "50847102",
+      "title": "pi_agent_rust \u2013 Native AI coding agent CLI written in Rust",
+      "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "points": 5,
+      "comments": 8,
+      "created_at": "2026-12-11T00:55:09Z",
+      "pph": 2.113,
+      "query": "ai agents"
+    },
+    {
+      "id": "50841566",
+      "title": "Does your agent need RL?",
+      "url": "https://www.withbeaker.ai/blog/do-you-really-need-rl",
+      "points": 5,
+      "comments": 2,
+      "created_at": "2026-12-10T17:57:07Z",
+      "pph": 0.536,
+      "query": "ai agents"
+    }
+  ]
+}

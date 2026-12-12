@@ -1,0 +1,106 @@
+{
+  "source": "Hacker News via Algolia API",
+  "collected_at": "2026-12-04T18:56:36+00:00",
+  "stories": [
+    {
+      "id": "50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "points": 807,
+      "comments": 425,
+      "created_at": "2026-12-04T00:55:48Z",
+      "pph": 44.8,
+      "query": "ai agents"
+    },
+    {
+      "id": "50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "points": 447,
+      "comments": 242,
+      "created_at": "2026-12-04T13:35:38Z",
+      "pph": 83.557,
+      "query": "mcp"
+    },
+    {
+      "id": "50762625",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "points": 84,
+      "comments": 30,
+      "created_at": "2026-12-04T16:03:19Z",
+      "pph": 29.083,
+      "query": "mcp"
+    },
+    {
+      "id": "50756320",
+      "title": "Tell HN: This Quarter saw the highest 'Who Wants To Be Hired' comments",
+      "url": "https://news.ycombinator.com/item?id=50756320",
+      "points": 10,
+      "comments": 5,
+      "created_at": "2026-12-04T04:06:45Z",
+      "pph": 0.674,
+      "query": "ai agents"
+    },
+    {
+      "id": "50748198",
+      "title": "Ask HN: Freelance Programmers \u2013 Where are you pivoting?",
+      "url": "https://news.ycombinator.com/item?id=50748198",
+      "points": 8,
+      "comments": 10,
+      "created_at": "2026-12-03T16:24:17Z",
+      "pph": 0.301,
+      "query": "claude code"
+    },
+    {
+      "id": "50762807",
+      "title": "Show HN: Tacit, silent speech headphones that work without calibration",
+      "url": "https://news.ycombinator.com/item?id=50762807",
+      "points": 7,
+      "comments": 8,
+      "created_at": "2026-12-04T16:15:37Z",
+      "pph": 2.609,
+      "query": "mcp"
+    },
+    {
+      "id": "50730767",
+      "title": "Show HN: Interlock, an open shell command safety classifier",
+      "url": "https://gauss.motor.dev/motor/interlock",
+      "points": 7,
+      "comments": 5,
+      "created_at": "2026-12-02T15:54:04Z",
+      "pph": 0.137,
+      "query": "llm safety"
+    },
+    {
+      "id": "50761564",
+      "title": "Ex #1 Kaggler releases Autofit: The agentic data scientist",
+      "url": "https://priorlabs.ai/blog-posts/autofit-release",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-04T14:48:37Z",
+      "pph": 1.452,
+      "query": "ai agents"
+    },
+    {
+      "id": "50759296",
+      "title": "Show HN: Padar.ai \u2013 A multiplayer workspace for agentic product development",
+      "url": "https://www.padar.ai/",
+      "points": 6,
+      "comments": 0,
+      "created_at": "2026-12-04T11:16:33Z",
+      "pph": 0.783,
+      "query": "ai agents"
+    },
+    {
+      "id": "50744857",
+      "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "points": 6,
+      "comments": 3,
+      "created_at": "2026-12-03T12:49:59Z",
+      "pph": 0.199,
+      "query": "claude code"
+    }
+  ]
+}

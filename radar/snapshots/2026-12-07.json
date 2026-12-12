@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T23:45:20+00:00",
+ "quota_units": 0,
+ "errors": [],
+ "channels": {},
+ "videos": [],
+ "stories": [
+  {
+   "id": "50801712",
+   "title": "Wazza OS \u2013 Talk to your agents. Watch them work in real apps (Linux)",
+   "url": "https://os.wazza.ai/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T22:39:09Z",
+   "query": "ai agents",
+   "pph": 0.907
+  },
+  {
+   "id": "50801384",
+   "title": "From app idea to App Store with an AI agent: the process, tooling and costs",
+   "url": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T22:11:57Z",
+   "query": "ai agents",
+   "pph": 0.642
+  },
+  {
+   "id": "50801102",
+   "title": "Wazza OS \u2013 Talk to your agents. Watch them work in real apps (Linux)",
+   "url": "https://news.ycombinator.com/item?id=50801102",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:47:51Z",
+   "query": "ai agents",
+   "pph": 0.511
+  },
+  {
+   "id": "50800907",
+   "title": "USB-terminal-MCP: give an AI agent a terminal on any computer",
+   "url": "https://github.com/stefanozampieri/usb-terminal-mcp",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:28:28Z",
+   "query": "ai agents",
+   "pph": 0.438
+  },
+  {
+   "id": "50800597",
+   "title": "Show HN: Kavanah \u2013 project management your AI agents can operate",
+   "url": "https://kavanah.ai",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T20:59:56Z",
+   "query": "ai agents",
+   "pph": 0.363
+  },
+  {
+   "id": "50799919",
+   "title": "Containing AI Agents with Honeytokens",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-07T20:09:02Z",
+   "query": "ai agents",
+   "pph": 0.555
+  },
+  {
+   "id": "50799901",
+   "title": "Show HN: Free tools for AI agents\u2013polls, sealed bids, time capsules, and more",
+   "url": "https://agenticweb.tools/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T20:07:45Z",
+   "query": "ai agents",
+   "pph": 0.551
+  },
+  {
+   "id": "50799515",
+   "title": "Actava Agent Cloud automates FDE workflow",
+   "url": "https://cloud.actava.ai/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T19:38:16Z",
+   "query": "ai agents",
+   "pph": 0.243
+  },
+  {
+   "id": "50799492",
+   "title": "Google engineers build production AI agent loops",
+   "url": "https://twitter.com/GoogleCloudTech/status/2129999268446400616",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T19:37:03Z",
+   "query": "ai agents",
+   "pph": 0.483
+  },
+  {
+   "id": "50799134",
+   "title": "Squint \u00b7 Design gallery your AI agent learns your taste from",
+   "url": "https://squint.to",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T19:09:38Z",
+   "query": "ai agents",
+   "pph": 0.218
+  },
+  {
+   "id": "50799073",
+   "title": "Show HN: Aice-x \u2013 Private web hosting where your AI agents publish plain HTML",
+   "url": "https://aice-x.com/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T19:05:49Z",
+   "query": "ai agents",
+   "pph": 0.215
+  },
+  {
+   "id": "50799001",
+   "title": "When AI Agents Start Spending Money",
+   "url": "https://www.s-anand.net/blog/when-ai-agents-start-spending-money/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T19:01:18Z",
+   "query": "ai agents",
+   "pph": 0.211
+  },
+  {
+   "id": "50798501",
+   "title": "Ask HN: Do you still read programming related books?",
+   "url": "https://news.ycombinator.com/item?id=50798501",
+   "points": 2,
+   "comments": 3,
+   "created_at": "2026-12-07T18:20:25Z",
+   "query": "ai agents",
+   "pph": 0.369
+  },
+  {
+   "id": "50798457",
+   "title": "Show HN: Magpie, an open-source trace database for AI agents in Rust",
+   "url": "https://github.com/magpiedb/magpie",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T18:17:23Z",
+   "query": "ai agents",
+   "pph": 0.366
+  },
+  {
+   "id": "50798431",
+   "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
+   "url": "https://theoma.ai",
+   "points": 5,
+   "comments": 2,
+   "created_at": "2026-12-07T18:15:39Z",
+   "query": "ai agents",
+   "pph": 0.91
+  },
+  {
+   "id": "50798115",
+   "title": "Show HN: RailSpec \u2013 Executable intent.yaml specs and guardrails for AI agents",
+   "url": "https://github.com/loopgain-ai/railspec",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:49:27Z",
+   "query": "ai agents",
+   "pph": 0.169
+  },
+  {
+   "id": "50797808",
+   "title": "Muse: Your Personal AI Agent, Now in the EU",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:23:10Z",
+   "query": "ai agents",
+   "pph": 0.157
+  },
+  {
+   "id": "50797795",
+   "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+   "points": 6,
+   "comments": 1,
+   "created_at": "2026-12-07T17:21:52Z",
+   "query": "ai agents",
+   "pph": 0.939
+  },
+  {
+   "id": "50797640",
+   "title": "GitHub Copilot Fusion",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:11:11Z",
+   "query": "ai agents",
+   "pph": 0.152
+  },
+  {
+   "id": "50797595",
+   "title": "Show HN: RudderWP \u2013 AI agents in wp-admin with Remote MCP and write approvals",
+   "url": "https://rudderwp.com/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:07:50Z",
+   "query": "ai agents",
+   "pph": 0.151
+  },
+  {
+   "id": "50797193",
+   "title": "Replication of Agentic Security Events: Audit and Investigation (Rogue-AI)",
+   "url": "https://arxiv.org/abs/2611.26553",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T16:33:31Z",
+   "query": "ai agents",
+   "pph": 0.139
+  },
+  {
+   "id": "50796309",
+   "title": "Show HN: Readyrepo \u2013 Check if your repo is ready for AI coding agents",
+   "url": "https://github.com/ccalabro/readyrepo",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T15:23:52Z",
+   "query": "ai agents",
+   "pph": 0.12
+  },
+  {
+   "id": "50796130",
+   "title": "Ask HN: Is there a real need for agentic transactions?",
+   "url": "https://news.ycombinator.com/item?id=50796130",
+   "points": 15,
+   "comments": 14,
+   "created_at": "2026-12-07T15:10:53Z",
+   "query": "ai agents",
+   "pph": 1.749
+  },
+  {
+   "id": "50795342",
+   "title": "New Era of Cyberattack: What I Learned from Investigating AI Attacks",
+   "url": "https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T14:01:09Z",
+   "query": "ai agents",
+   "pph": 0.103
+  },
+  {
+   "id": "50795326",
+   "title": "Show HN: QA Superteam \u2013 Open-source QA skills for AI coding agents",
+   "url": "https://github.com/Yazeedx0/qa-superteam",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T13:59:42Z",
+   "query": "ai agents",
+   "pph": 0.102
+  },
+  {
+   "id": "50794379",
+   "title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+   "url": "https://tornikeo.com/13-days-of-agent-hosting/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T12:21:47Z",
+   "query": "ai agents",
+   "pph": 0.088
+  },
+  {
+   "id": "50794252",
+   "title": "Hax: An AI coding agent as a lightweight Unix tool \u2013 Ubuntu Summit 26.10 [video]",
+   "url": "https://www.youtube.com/watch?v=4mS7UvCFc6c",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T12:07:09Z",
+   "query": "ai agents",
+   "pph": 0.086
+  },
+  {
+   "id": "50793967",
+   "title": "E2M: Teaching AI agents to organize memory by topic instead of rigid chunks",
+   "url": "https://arxiv.org/abs/2612.05645",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T11:32:38Z",
+   "query": "ai agents",
+   "pph": 0.082
+  },
+  {
+   "id": "50793933",
+   "title": "Nemo \u2013 AI agents that test your web app like a human, inside YAML E2E tests",
+   "url": "https://github.com/miroslaws8/nemo",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T11:28:25Z",
+   "query": "ai agents",
+   "pph": 0.081
+  },
+  {
+   "id": "50793841",
+   "title": "Show HN: CO2 \u2013 Incremental computation for AI agents",
+   "url": "https://github.com/Bhanuj-AI/context-coherence",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T11:13:15Z",
+   "query": "ai agents",
+   "pph": 0.16
+  },
+  {
+   "id": "50802178",
+   "title": "A map of where a business ranks in Google's Local Services Ads",
+   "url": "https://localserviceadsranking.com/sample",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T23:31:20Z",
+   "query": "mcp",
+   "pph": 1.0
+  },
+  {
+   "id": "50801737",
+   "title": "Show HN: Beta Club, private 3-checkpoint beta testing with ICP-matched users",
+   "url": "https://trybeta.club/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T22:41:26Z",
+   "query": "mcp",
+   "pph": 0.939
+  },
+  {
+   "id": "50801595",
+   "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "url": "https://github.com/EveningStudy/verre",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-12-07T22:29:54Z",
+   "query": "mcp",
+   "pph": 3.181
+  },
+  {
+   "id": "50800907",
+   "title": "USB-terminal-MCP: give an AI agent a terminal on any computer",
+   "url": "https://github.com/stefanozampieri/usb-terminal-mcp",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:28:28Z",
+   "query": "mcp",
+   "pph": 0.438
+  },
+  {
+   "id": "50800677",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "points": 303,
+   "comments": 55,
+   "created_at": "2026-12-07T21:06:26Z",
+   "query": "mcp",
+   "pph": 114.408
+  },
+  {
+   "id": "50800676",
+   "title": "Show HN: I Remade GORILLA.BAS for the Browser",
+   "url": "https://news.ycombinator.com/item?id=50800676",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:06:10Z",
+   "query": "mcp",
+   "pph": 0.377
+  },
+  {
+   "id": "50800009",
+   "title": "Show HN: Word of Model, a review site for agents",
+   "url": "https://word-of-model.com/",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-12-07T20:15:43Z",
+   "query": "mcp",
+   "pph": 0.859
+  },
+  {
+   "id": "50799901",
+   "title": "Show HN: Free tools for AI agents\u2013polls, sealed bids, time capsules, and more",
+   "url": "https://agenticweb.tools/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T20:07:45Z",
+   "query": "mcp",
+   "pph": 0.551
+  },
+  {
+   "id": "50798894",
+   "title": "Show HN: A map of where your savings would last a lifetime",
+   "url": "https://wheretoretire.app",
+   "points": 58,
+   "comments": 41,
+   "created_at": "2026-12-07T18:50:29Z",
+   "query": "mcp",
+   "pph": 11.802
+  },
+  {
+   "id": "50798832",
+   "title": "OpenWare: Open firmware for Miniware's TS1C soldering iron and MHP50 hot plate",
+   "url": "https://openware-project.github.io/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T18:46:21Z",
+   "query": "mcp",
+   "pph": 0.401
+  },
+  {
+   "id": "50798715",
+   "title": "High-res sim of merging neutron stars has shown the formation of a magnetar",
+   "url": "https://www.aei.mpg.de/1521563/high-resolution-simulation-of-merging-neutron-stars",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T18:37:45Z",
+   "query": "mcp",
+   "pph": 0.195
+  },
+  {
+   "id": "50798681",
+   "title": "Show HN: Plasmite 2.0 \u2013 Schemaless IPC for agent swarms and small devices",
+   "url": "https://github.com/sandover/plasmite",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T18:34:20Z",
+   "query": "mcp",
+   "pph": 0.193
+  },
+  {
+   "id": "50797997",
+   "title": "Arm MCP Server",
+   "url": "https://developer.arm.com/servers-and-cloud-computing/arm-mcp-server",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T17:39:12Z",
+   "query": "mcp",
+   "pph": 0.328
+  },
+  {
+   "id": "50797908",
+   "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+   "url": "https://memorooms.app",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:31:20Z",
+   "query": "mcp",
+   "pph": 0.16
+  },
+  {
+   "id": "50797891",
+   "title": "Show HN: Any US town as a story-driven open-world game, from open map data",
+   "url": "https://gamemog.com/create",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T17:30:26Z",
+   "query": "mcp",
+   "pph": 0.32
+  },
+  {
+   "id": "50797620",
+   "title": "Checks against 11 SQL MCP servers: the database role mattered most",
+   "url": "https://facewang753.github.io/mcp-sql-probe/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T17:09:24Z",
+   "query": "mcp",
+   "pph": 0.303
+  },
+  {
+   "id": "50797595",
+   "title": "Show HN: RudderWP \u2013 AI agents in wp-admin with Remote MCP and write approvals",
+   "url": "https://rudderwp.com/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:07:50Z",
+   "query": "mcp",
+   "pph": 0.151
+  },
+  {
+   "id": "50797466",
+   "title": "Show HN: Claude Context Breakdown \u2013 /context on steroids",
+   "url": "https://github.com/chapati23/claude-context-breakdown/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T16:56:16Z",
+   "query": "mcp",
+   "pph": 0.147
+  },
+  {
+   "id": "50797394",
+   "title": "Show HN: Onlinecompiler.io, an API that runs and judges code in 46 languages",
+   "url": "https://onlinecompiler.io/docs",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T16:50:38Z",
+   "query": "mcp",
+   "pph": 0.145
+  },
+  {
+   "id": "50797001",
+   "title": "Show HN: Isoboard \u2013 Paste screenshots as editable text, tables and images",
+   "url": "https://isoboard.app/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T16:18:32Z",
+   "query": "mcp",
+   "pph": 0.134
+  },
+  {
+   "id": "50796763",
+   "title": "Show HN: Photon \u2013 a tiny open-weights model that flags log anomalies on a CPU",
+   "url": "https://superlog.sh/blog/introducing-photon",
+   "points": 5,
+   "comments": 3,
+   "created_at": "2026-12-07T15:58:09Z",
+   "query": "mcp",
+   "pph": 0.642
+  },
+  {
+   "id": "50796649",
+   "title": "Is ty ready to replace Mypy and Pyright?",
+   "url": "https://codecut.ai/ty-vs-mypy-pyright-pyrefly/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T15:49:26Z",
+   "query": "mcp",
+   "pph": 0.252
+  },
+  {
+   "id": "50796542",
+   "title": "Intel finds Hyper-Threading bug affecting multiple Core CPU generations",
+   "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T15:42:14Z",
+   "query": "mcp",
+   "pph": 0.124
+  },
+  {
+   "id": "50796130",
+   "title": "Ask HN: Is there a real need for agentic transactions?",
+   "url": "https://news.ycombinator.com/item?id=50796130",
+   "points": 15,
+   "comments": 14,
+   "created_at": "2026-12-07T15:10:53Z",
+   "query": "mcp",
+   "pph": 1.749
+  },
+  {
+   "id": "50796125",
+   "title": "Show HN: TruVisits \u2013 Privacy-first web analytics that only counts human visits",
+   "url": "https://truvisits.app",
+   "points": 1,
+   "comments": 1,
+   "created_at": "2026-12-07T15:10:15Z",
+   "query": "mcp",
+   "pph": 0.116
+  },
+  {
+   "id": "50796013",
+   "title": "Closest black hole to Earth uncovered in Gaia's new Milky Way map",
+   "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T15:00:09Z",
+   "query": "mcp",
+   "pph": 0.114
+  },
+  {
+   "id": "50795810",
+   "title": "Tesla battery supplier halts all global plants after cyberattack",
+   "url": "https://www.thetimes.com/business/technology/article/07lg-cp2hsvdgn",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-12-07T14:44:03Z",
+   "query": "mcp",
+   "pph": 0.333
+  },
+  {
+   "id": "50795714",
+   "title": "VS Code: clicking a malicious MCP notification link could execute code",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120779",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-07T14:35:56Z",
+   "query": "mcp",
+   "pph": 0.218
+  },
+  {
+   "id": "50795336",
+   "title": "A map of almost 40k places in the US that have been renamed",
+   "url": "https://www.beautifulpublicdata.com/places-renamed/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T14:00:51Z",
+   "query": "mcp",
+   "pph": 0.205
+  },
+  {
+   "id": "50795332",
+   "title": "Show HN: Free MCP server that scores iOS app ideas with live App Store data",
+   "url": "https://github.com/AppFactoryGB/appfactory-research",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T14:00:14Z",
+   "query": "mcp",
+   "pph": 0.103
+  },
+  {
+   "id": "50801595",
+   "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "url": "https://github.com/EveningStudy/verre",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-12-07T22:29:54Z",
+   "query": "claude code",
+   "pph": 3.181
+  },
+  {
+   "id": "50801102",
+   "title": "Wazza OS \u2013 Talk to your agents. Watch them work in real apps (Linux)",
+   "url": "https://news.ycombinator.com/item?id=50801102",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:47:51Z",
+   "query": "claude code",
+   "pph": 0.511
+  },
+  {
+   "id": "50800707",
+   "title": "Show HN: Agent-librarian \u2013 find the stale notes in Claude Code's memory",
+   "url": "https://github.com/gesposito/agent-librarian",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T21:08:45Z",
+   "query": "claude code",
+   "pph": 0.383
+  },
+  {
+   "id": "50800252",
+   "title": "I just wanted to find my Claude Code sessions. Somehow, I built Threadbase",
+   "url": "https://threadbase.sh/blog/i-just-wanted-to-find-my-claude-code-sessions",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T20:32:48Z",
+   "query": "claude code",
+   "pph": 0.312
+  },
+  {
+   "id": "50800207",
+   "title": "Anthropic RCT: Claude Code users started 14% more projects, no more papers",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T20:29:50Z",
+   "query": "claude code",
+   "pph": 0.307
+  },
+  {
+   "id": "50799976",
+   "title": "Show HN: Automation, chat, code and now design in Pine",
+   "url": "https://twitter.com/0xca0a/status/2129957800721986041",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T20:12:39Z",
+   "query": "claude code",
+   "pph": 0.564
+  },
+  {
+   "id": "50799948",
+   "title": "How to estimate Claude Code's carbon footprint",
+   "url": "https://centrail.org/newsletter/claude-code-carbon-footprint",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T20:11:10Z",
+   "query": "claude code",
+   "pph": 0.56
+  },
+  {
+   "id": "50799092",
+   "title": "Show HN: Claude-16gb, run several Claude Code sessions on a 16 GB Linux laptop",
+   "url": "https://github.com/https-shubhamsahu/claude-16gb",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T19:06:53Z",
+   "query": "claude code",
+   "pph": 0.215
+  },
+  {
+   "id": "50798819",
+   "title": "Claude-mem \u2013 Memory vault and PR reviewer for Claude Code",
+   "url": "https://github.com/musawirali/claude-mem",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T18:45:46Z",
+   "query": "claude code",
+   "pph": 0.2
+  },
+  {
+   "id": "50798252",
+   "title": "Show HN: Zenboard \u2013 A Kanban board that turns Claude Code sessions into cards",
+   "url": "https://github.com/gabrieljoel/gabezen-board",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T18:01:15Z",
+   "query": "claude code",
+   "pph": 0.349
+  },
+  {
+   "id": "50797908",
+   "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+   "url": "https://memorooms.app",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T17:31:20Z",
+   "query": "claude code",
+   "pph": 0.16
+  },
+  {
+   "id": "50797466",
+   "title": "Show HN: Claude Context Breakdown \u2013 /context on steroids",
+   "url": "https://github.com/chapati23/claude-context-breakdown/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T16:56:16Z",
+   "query": "claude code",
+   "pph": 0.147
+  },
+  {
+   "id": "50796712",
+   "title": "Claude in Chrome Blocking *.amazon.com",
+   "url": "https://github.com/anthropics/claude-code/issues/114337",
+   "points": 1,
+   "comments": 1,
+   "created_at": "2026-12-07T15:54:50Z",
+   "query": "claude code",
+   "pph": 0.128
+  },
+  {
+   "id": "50795517",
+   "title": "Show HN: Leftoff, repo notes that Claude Code and Cursor read on start",
+   "url": "https://github.com/Leftoff/leftoff",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T14:18:06Z",
+   "query": "claude code",
+   "pph": 0.106
+  },
+  {
+   "id": "50795511",
+   "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+   "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+   "points": 27,
+   "comments": 5,
+   "created_at": "2026-12-07T14:17:32Z",
+   "query": "claude code",
+   "pph": 2.853
+  },
+  {
+   "id": "50795509",
+   "title": "Show HN: The Reset Wars (Tracking Codex, Antigravity, and Claude Code Resets)",
+   "url": "https://theresetwars.com/",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T14:17:21Z",
+   "query": "claude code",
+   "pph": 0.211
+  },
+  {
+   "id": "50793964",
+   "title": "Claude Code started to block Amazon so I fixed it myself",
+   "url": "https://twitter.com/jonathanyly/status/2129530729248018696",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-12-07T11:32:27Z",
+   "query": "claude code",
+   "pph": 0.246
+  },
+  {
+   "id": "50793782",
+   "title": "Show HN: HK resellers are offering Claude/Codex offers 90% off",
+   "url": "https://news.ycombinator.com/item?id=50793782",
+   "points": 1,
+   "comments": 1,
+   "created_at": "2026-12-07T11:04:37Z",
+   "query": "claude code",
+   "pph": 0.079
+  },
+  {
+   "id": "50793321",
+   "title": "Any model is nerfed if it starts saying \"you are right and I am sorry\"",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1yesvvt/any_model_is_nerfed_if_it_started_saying_you_are/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T10:03:14Z",
+   "query": "claude code",
+   "pph": 0.073
+  },
+  {
+   "id": "50792919",
+   "title": "Show HN: Guardians of the Token \u2013 save Claude Code tokens, keep secrets local",
+   "url": "https://github.com/tonylee2016/guardians_of_the_token",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T08:57:29Z",
+   "query": "claude code",
+   "pph": 0.068
+  },
+  {
+   "id": "50792045",
+   "title": "Show HN: Find the Ghostty theme you'll like the most",
+   "url": "https://jacul.github.io/ghostty-theme-finder/",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-07T06:58:01Z",
+   "query": "claude code",
+   "pph": 0.119
+  },
+  {
+   "id": "50791581",
+   "title": "Show HN: Imgpeek \u2013 images and video frames in your terminal and in Claude Code",
+   "url": "https://github.com/danielyj147/imgpeek",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-07T05:45:46Z",
+   "query": "claude code",
+   "pph": 0.056
+  },
+  {
+   "id": "50790257",
+   "title": "Claude in Chrome blocks all of amazon.com",
+   "url": "https://github.com/anthropics/claude-code/issues/114233",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-07T02:25:56Z",
+   "query": "claude code",
+   "pph": 0.094
+  },
+  {
+   "id": "50789756",
+   "title": "Show HN: Ayigora \u2013 Socratic Questioning, on Demand",
+   "url": "https://ayigora.com",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-07T01:08:24Z",
+   "query": "claude code",
+   "pph": 0.088
+  },
+  {
+   "id": "50787423",
+   "title": "Show HN: A dedicated inbox for code review",
+   "url": "https://plannotator.ai/inbox/review/",
+   "points": 4,
+   "comments": 0,
+   "created_at": "2026-12-06T20:31:28Z",
+   "query": "claude code",
+   "pph": 0.147
+  },
+  {
+   "id": "50787054",
+   "title": "Show HN: My Physical Media Collection",
+   "url": "https://data.jordanscales.com/views/media-collection/",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-06T19:53:45Z",
+   "query": "claude code",
+   "pph": 0.036
+  },
+  {
+   "id": "50786901",
+   "title": "Show HN: Symphony Forge \u2013 Claude builds, Codex reviews, Gemini reads the plan",
+   "url": "https://github.com/vrknetha/symphony-forge",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-06T19:37:08Z",
+   "query": "claude code",
+   "pph": 0.036
+  },
+  {
+   "id": "50786749",
+   "title": "Ask HN: Anyone comfortable with coding agent CLI abstraction?",
+   "url": "https://news.ycombinator.com/item?id=50786749",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-06T19:20:35Z",
+   "query": "claude code",
+   "pph": 0.035
+  },
+  {
+   "id": "50786319",
+   "title": "Add a stylish and info-dense status line to Claude Code",
+   "url": "https://www.visualmode.dev/add-stylish-and-info-dense-status-line-to-claude-code",
+   "points": 5,
+   "comments": 0,
+   "created_at": "2026-12-06T18:39:26Z",
+   "query": "claude code",
+   "pph": 0.172
+  },
+  {
+   "id": "50786172",
+   "title": "Anthropic's AI coding boom pushed it to replace Git",
+   "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-06T18:26:54Z",
+   "query": "claude code",
+   "pph": 0.068
+  },
+  {
+   "id": "50782538",
+   "title": "Booby-trapping an LLM with weight-space tripwires",
+   "url": "https://deepaksingh98.github.io/projects/safety-wire/",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-12-06T09:56:21Z",
+   "query": "llm safety",
+   "pph": 0.079
+  }
+ ]
+}
